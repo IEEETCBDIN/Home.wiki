@@ -1,6 +1,6 @@
 ## IEEE Network Magazine Special Issue on BDIN
 
-You are welcome to submit the paper to IEEE Network Magazine on Big Data Intelligent Networking. 
+You are welcome to submit the paper to IEEE Network Magazine Special Issue on Big Data Intelligent Networking. 
 
 https://www.comsoc.org/publications/magazines/ieee-network/cfp/big-data-intelligent-networking
 
