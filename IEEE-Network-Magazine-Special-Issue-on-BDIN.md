@@ -1,4 +1,4 @@
-## IEEE Network Magazine SI on BDIN
+## IEEE Network Magazine Special Issue on BDIN
 
 You are welcome to submit the paper to IEEE Network Magazine on Big Data Intelligent Networking. 
 
