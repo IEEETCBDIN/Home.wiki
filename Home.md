@@ -120,3 +120,15 @@ https://www.linkedin.com/groups/8673834
 
 ### Google sites: 
 https://sites.google.com/site/tcbdinieee/
+
+---------------------------------------New----------------------------------------------------
+### IEEE Network Magazine Special Issue on Big Data Intelligent Networking. 
+https://www.comsoc.org/publications/magazines/ieee-network/cfp/big-data-intelligent-networking 
+
+### Transactions on Emerging Telecommunications Technologies (ETT) 
+Special Issue on Intelligent Resource Management in Cloud Computing and Networking 
+
+https://wol-prod-cdn.literatumonline.com/pb-assets/assets/21613915/Intelligent%20Resource%20Management%20in%20Cloud%20Computing%20and%20Networking.pdf
+
+### INFOCOM 2019 ICCN workshop
+https://infocom2019.ieee-infocom.org/workshop-intelligent-cloud-computing-and-networking
