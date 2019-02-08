@@ -45,7 +45,7 @@ Final Decision Notification: 1 March 2020
 Final Manuscript Deadline: 1 April 2020
 Publication Date: July 2020
 
-Guest Editors
+**Guest Editors**
 
 **Ruidong Li**
 
