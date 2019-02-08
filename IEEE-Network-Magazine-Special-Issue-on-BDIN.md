@@ -48,20 +48,26 @@ Publication Date: July 2020
 Guest Editors
 
 Ruidong Li
+
 National Institute of Information and Communications Technology, Japan
 
 Houbing Song
+
 Embry-Riddle Aeronautical University, USA
 
 Jiannong Cao
+
 Hong Kong Polytechnic University, Hong Kong
 
 Payam Barnaghi
+
 University of Surrey, UK
 
 Jie Li
+
 Shanghai Jiaotong University, China
 
 Constandinos X. Mavromoustakis
+
 University of Nicosia, Cyprus
 
