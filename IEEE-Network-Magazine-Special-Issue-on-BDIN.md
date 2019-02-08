@@ -4,7 +4,8 @@ You are welcome to submit the paper to IEEE Network Magazine on Big Data Intelli
 
 https://www.comsoc.org/publications/magazines/ieee-network/cfp/big-data-intelligent-networking
 
-##Call for Papers
+## Call for Papers
+
 A vast amount of big data is opening the era of the data-driven solutions which will shape communication networks. Current networks are often designed based on the static end-to-end design principle, and their complexity has dramatically increased over the past several decades, which hinders the efficient and intelligent provision of big data. Both networking for big data and big data analytics in networking applications pose great challenges for industry and academic researchers.
 
 Small devices are continuously generating data, which are processed, cached, analyzed, and finally stored on in-network storages (e.g., routers), edge servers, or Clouds. From them, users efficiently and securely discover and fetch big data for diverse purposes. Intelligent networking technologies should be designed to effectively support such big data distribution, processing, and sharing.
