@@ -35,6 +35,9 @@ Lead Guest Editor:
 Bo Rong, Communications Research Centre Canada
 
 Guest Editors:
+
 William Liu, Auckland University of Technology, New Zealand
+
 Michel Kadoch, École de technologie supérieure, Université du Québec, Canada
+
 Ruidong Li, National Institute of Information and Communications Technology, Tokyo, Japan
