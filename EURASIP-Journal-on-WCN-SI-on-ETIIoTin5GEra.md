@@ -1,8 +1,9 @@
-You are welcome to submit the paper to the EURASIP Journal on WCN SI on Evolutional Trends of Intelligent IoT in 5G Era
+You are welcome to submit the paper to the EURASIP Journal on Wireless Communications and Networking Special Issue on Evolutional Trends of Intelligent IoT in 5G Era
 
 https://jwcn-eurasipjournals.springeropen.com/evolutional-trends-intelligent-iot
 
 Call for papers: Evolutional Trends of Intelligent IoT in 5G Era
+
 EURASIP Journal on Wireless Communications and Networking welcomes submissions to the special issue on 'Evolutional Trends of Intelligent IoT in 5G Era'.
 
 To exploit the huge potential market value of networked things, connecting and understanding objects rather than users has been driving the new wave of technological evolution. For example, a huge number of sensors and video cameras scatter in every corner of the city to gather different types of data. The sensed data is delivered through the Internet to control centers in different administrative sectors or vertical industries for improved service provision. The increasing wireless data requirements significantly exacerbate the problem of energy and spectrum shortage.
