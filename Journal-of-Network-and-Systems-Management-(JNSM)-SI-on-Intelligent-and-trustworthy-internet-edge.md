@@ -42,30 +42,29 @@ elsewhere, from both academia and industry presenting novel research
 addressing the aforementioned challenges.
 
 Topics of interest include, but not limited to:
- Secure intelligent edge systems and networking
-architectures/protocols to integrate storage, computation, and networking
- Secure intelligent coordination and networking between edge, fog, and cloud
- Software architectures and toolkits for secure intelligent Internet edge
- Trust management and networking among intelligent edges
- Intelligent and secure service function/computation chaining
- Secure NFV, SDN, and network slicing for distributed computations
- Secure ICN with/for edge-enabled Internet
- Secure in-network computation for future networks, inter-data center networking and 5G
- Privacy management for intelligent Internet edge
- Accountability, reliability, and resiliency for intelligent Internet edge
- Quality of Service/Experience and energy efficiency for secure intelligent Internet edges
- Distributed AI with/for secure edge networking
- Distributed ML with enhanced data privacy, ownership, and obfuscation
- Integrating Blockchain with distributed edges and Internet finance
- Data mining and big data analytics for security management in edgenetworking
- Trustworthy data collection and processing for big data at the edge
- Privacy-preserving big data processing at the edge
- Emerging applications for intelligent secure Internet edge, such as AR/VR, IoT, industrial IoT
-for Industry 4.0, 5G, cyber-physical systems, smart cities, vehicular systems, healthcare
- Management framework for intelligent secure Internet edge
+ Secure intelligent edge systems and networking architectures/protocols to integrate storage, computation, and networking \
+ Secure intelligent coordination and networking between edge, fog, and cloud\
+ Software architectures and toolkits for secure intelligent Internet edge\
+ Trust management and networking among intelligent edges\
+ Intelligent and secure service function/computation chaining\
+ Secure NFV, SDN, and network slicing for distributed computations\
+ Secure ICN with/for edge-enabled Internet\
+ Secure in-network computation for future networks, inter-data center networking and 5G\
+ Privacy management for intelligent Internet edge\
+ Accountability, reliability, and resiliency for intelligent Internet edge\
+ Quality of Service/Experience and energy efficiency for secure intelligent Internet edges\
+ Distributed AI with/for secure edge networking\
+ Distributed ML with enhanced data privacy, ownership, and obfuscation\
+ Integrating Blockchain with distributed edges and Internet finance\
+ Data mining and big data analytics for security management in edgenetworking\
+ Trustworthy data collection and processing for big data at the edge\
+ Privacy-preserving big data processing at the edge\
+ Emerging applications for intelligent secure Internet edge, such as AR/VR, IoT, industrial IoT\
+for Industry 4.0, 5G, cyber-physical systems, smart cities, vehicular systems, healthcare\
+ Management framework for intelligent secure Internet edge\
  Security performance monitoring, measurements, modelling, and evaluations for intelligent
-Internet edge
- SDN/NFV security architectures and applications for Internet edge
+Internet edge\
+ SDN/NFV security architectures and applications for Internet edge\
  Security mechanisms in wireless SDN/NFV
 
 
