@@ -42,6 +42,7 @@ elsewhere, from both academia and industry presenting novel research
 addressing the aforementioned challenges.
 
 Topics of interest include, but not limited to:
+
  Secure intelligent edge systems and networking architectures/protocols to integrate storage, computation, and networking \
  Secure intelligent coordination and networking between edge, fog, and cloud\
  Software architectures and toolkits for secure intelligent Internet edge\
